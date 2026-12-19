@@ -35,3 +35,5 @@ Sei que ainda tenho muito para aprender, mas cada linha de código é um passo a
 Todo programador já foi iniciante um dia. O importante é nunca desistir! 💙
 
 ⭐ Obrigado por visitar meu perfil! Seja bem-vindo à minha jornada na programação!
+
+Feito com 💙 por Daniel!
