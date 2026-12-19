@@ -55,5 +55,3 @@ Sei que ainda tenho muito para aprender, mas cada linha de código é um passo a
 ---
 
 ⭐ Obrigado por visitar meu perfil! Seja bem-vindo à minha jornada na programação!
-
-**Feito com 💙 por Daniel!**
